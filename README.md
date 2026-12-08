@@ -33,9 +33,9 @@ Iris versicolor sits in the middle in size.
 Iris virginica has the largest petals.
 
 <p align="center">
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Irissetosa1.jpg?width=380" height="230" alt="Iris setosa">
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Iris_versicolor_3.jpg?width=380" height="230" alt="Iris versicolor">
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Iris_virginica.jpg?width=380" height="230" alt="Iris virginica">
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Irissetosa1.jpg?width=380" height="200" alt="Iris setosa">
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Iris_versicolor_3.jpg?width=380" height="200" alt="Iris versicolor">
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Iris_virginica.jpg?width=380" height="200" alt="Iris virginica">
 </p>
 
 The petal measurements show the same difference in numbers.
