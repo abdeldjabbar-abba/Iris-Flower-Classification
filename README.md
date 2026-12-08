@@ -1,9 +1,9 @@
 <h1 align="center">Iris Flower Classification</h1>
 
 <p align="center">
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Irissetosa1.jpg?width=380" height="230" alt="Iris setosa">
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Iris_versicolor_3.jpg?width=380" height="230" alt="Iris versicolor">
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Iris_virginica.jpg?width=380" height="230" alt="Iris virginica">
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Irissetosa1.jpg?width=380" height="200" alt="Iris setosa">
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Iris_versicolor_3.jpg?width=380" height="200" alt="Iris versicolor">
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Iris_virginica.jpg?width=380" height="200" alt="Iris virginica">
 </p>
 
 <p align="center"><b>Setosa</b> &nbsp;&nbsp;|&nbsp;&nbsp; <b>Versicolor</b> &nbsp;&nbsp;|&nbsp;&nbsp; <b>Virginica</b></p>
