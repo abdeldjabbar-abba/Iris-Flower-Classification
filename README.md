@@ -8,6 +8,7 @@
 
 <p align="center"><b>Setosa</b> &nbsp;&nbsp;|&nbsp;&nbsp; <b>Versicolor</b> &nbsp;&nbsp;|&nbsp;&nbsp; <b>Virginica</b></p>
 
+
 ---
 
 ## About
@@ -181,13 +182,5 @@ Iris-Flower-Classification/
 └── images/
     ├── class_balance.png
     ├── petal_scatter.png
-    ├── boxplots.png
-    ├── correlation_heatmap.png
-    ├── model_comparison.png
-    ├── cv_comparison.png
-    ├── confusion_matrix.png
-    ├── notebook_histograms.png
-    ├── notebook_pairplot.png
-    ├── notebook_decision_tree.png
-    └── notebook_svm_boundary.png
+    ......................
 ```
