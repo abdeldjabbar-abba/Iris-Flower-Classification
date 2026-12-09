@@ -8,8 +8,6 @@
 
 <p align="center"><b>Setosa</b> &nbsp;&nbsp;|&nbsp;&nbsp; <b>Versicolor</b> &nbsp;&nbsp;|&nbsp;&nbsp; <b>Virginica</b></p>
 
-<p align="center">Photos from Wikimedia Commons.</p>
-
 ---
 
 ## About
